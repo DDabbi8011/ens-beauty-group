@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#1A1E15" />
+<title>Brand — ENS Beauty Group</title>
+<meta name="description" content="A house of ENS Beauty Group — organic, fermented, scientifically natural skincare." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" />
+<link rel="stylesheet" href="css/styles.css?v=20260704e" />
+<script type="importmap">
+{ "imports": { "motion": "https://cdn.jsdelivr.net/npm/motion@12.42.2/+esm" } }
+</script>
+</head>
+<body class="bp">
+
+<div class="cursor-dot" aria-hidden="true"></div>
+<div class="cursor-ring" aria-hidden="true"></div>
+
+<div class="preloader" id="preloader">
+  <div class="preloader__inner">
+    <svg class="preloader__leaf" viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M30 54C44 45 52 31 52 16 35 18 20 29 20 47M30 54C23 41 21 24 30 6"/></svg>
+    <div class="preloader__mark" id="preMark">ENS BEAUTY GROUP</div>
+    <div class="preloader__bar"><span id="preBar"></span></div>
+    <div class="preloader__pct"><span id="prePct">0</span>% · SCIENTIFICALLY NATURAL</div>
+  </div>
+</div>
+
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- Navigation -->
+<nav class="nav" id="nav">
+  <a href="index.html#top" class="nav__logo" data-cursor>
+    <svg class="leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21C19 17 22 11 22 5 13 6 6 11 6 19M12 21C9 15 8 8 12 2"/></svg>
+    ENS
+  </a>
+  <div class="nav__menu" id="navMenu">
+    <a class="nav__link" href="index.html#about" data-cursor data-ko="회사소개">About</a>
+    <a class="nav__link" href="index.html#brands" data-cursor data-ko="브랜드">Brands</a>
+    <a class="nav__link" href="index.html#science" data-cursor data-ko="기술력">Science</a>
+    <a class="nav__link" href="index.html#heritage" data-cursor data-ko="연혁">Heritage</a>
+    <a class="nav__link" href="index.html#global" data-cursor data-ko="글로벌">Global</a>
+    <a class="nav__link" href="index.html#csr" data-cursor data-ko="CSR">CSR</a>
+    <a class="nav__link" href="index.html#news" data-cursor data-ko="뉴스">News</a>
+    <a class="nav__link" href="index.html#enquiry" data-cursor data-ko="문의">Enquiry</a>
+  </div>
+  <div class="nav__right">
+    <div class="lang">
+      <button id="langEn" class="active" data-cursor>EN</button><span class="sep">/</span><button id="langKo" data-cursor>KO</button>
+    </div>
+    <button class="nav__burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<main id="top">
+  <!-- Brand hero -->
+  <header class="bp-hero" id="bpHero">
+    <div class="bp-hero__img"><img id="bpHeroImg" src="" alt=""></div>
+    <div class="bp-hero__scrim" id="bpScrim"></div>
+    <div class="wrap">
+      <div class="bp-hero__crumb"><a href="index.html#brands" data-cursor data-ko="브랜드">Brands</a> <span>/</span> <span id="bpCrumb"></span></div>
+      <img class="bp-hero__logo" id="bpLogo" src="" alt="" />
+      <h1 id="bpName"></h1>
+      <div class="bp-hero__tag" id="bpTag"></div>
+      <p class="bp-hero__intro" id="bpIntro"></p>
+      <div class="bp-hero__links" id="bpLinks"></div>
+    </div>
+  </header>
+
+  <!-- Brand story + facts -->
+  <section class="bp-story">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow" id="bpStoryEyebrow" data-reveal="left" data-ko="브랜드 스토리">The House</span>
+        <p data-reveal data-delay="1" id="bpStory"></p>
+      </div>
+      <div class="bp-facts" id="bpFacts" data-reveal data-delay="1"></div>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section class="bp-products" id="products">
+    <div class="wrap">
+      <div class="bp-products__head">
+        <div>
+          <span class="eyebrow" id="bpProdEyebrow" data-ko="컬렉션">The Collection</span>
+          <h2 class="section-title" id="bpProdTitle" data-ko="제품">Products</h2>
+        </div>
+      </div>
+      <div class="bp-filters" id="bpFilters"></div>
+      <div class="bp-grid" id="bpGrid"></div>
+    </div>
+  </section>
+
+  <!-- Other houses -->
+  <section class="bp-others">
+    <div class="wrap">
+      <div class="bp-others__head">
+        <span class="eyebrow" style="justify-content:center;display:inline-flex" data-ko="다른 하우스">Explore More</span>
+        <h2 class="section-title" data-ko="다른 하우스들">The other houses</h2>
+      </div>
+      <div class="bp-others__grid" id="bpOthers"></div>
+    </div>
+  </section>
+</main>
+
+<!-- Product modal -->
+<div class="bp-modal" id="bpModal" aria-hidden="true">
+  <div class="bp-modal__bg" data-close></div>
+  <div class="bp-modal__box">
+    <button class="bp-modal__close" data-close aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <div class="bp-modal__media" id="mdMedia"></div>
+    <div class="bp-modal__info">
+      <div class="bp-modal__cat" id="mdCat"></div>
+      <h3 class="bp-modal__name" id="mdName"></h3>
+      <p class="bp-modal__desc" id="mdDesc"></p>
+      <div class="bp-modal__price" id="mdPrice"></div>
+      <div class="bp-modal__cta" id="mdCta"></div>
+    </div>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a href="index.html#top" class="nav__logo"><svg class="leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21C19 17 22 11 22 5 13 6 6 11 6 19M12 21C9 15 8 8 12 2"/></svg>ENS Beauty Group</a>
+        <p data-ko="이든 내추럴 사이언스. 자연을 통한 과학으로 완성한 유기농 발효 화장품.">Eden Natural Science. Organic fermented cosmetics, engineered by nature and proven by science.</p>
+      </div>
+      <div class="footer__col">
+        <h5 data-ko="회사">Company</h5>
+        <a href="index.html#about" data-cursor data-ko="회사소개">Our Story</a>
+        <a href="index.html#science" data-cursor data-ko="기술력">Innovation</a>
+        <a href="index.html#heritage" data-cursor data-ko="연혁">Heritage</a>
+        <a href="index.html#global" data-cursor data-ko="글로벌">Global</a>
+      </div>
+      <div class="footer__col">
+        <h5 data-ko="브랜드">Brands</h5>
+        <a href="brand.html?b=whamisa" data-cursor>WHAMISA</a>
+        <a href="brand.html?b=oolu" data-cursor>1655H OOLU</a>
+        <a href="brand.html?b=beausome" data-cursor>BEAUSOME</a>
+        <a href="brand.html?b=ausome" data-cursor>AUSOME · NEW DAYS</a>
+      </div>
+      <div class="footer__col">
+        <h5 data-ko="패밀리 사이트">Family Sites</h5>
+        <a href="https://www.whamisa.us" target="_blank" rel="noopener" data-cursor>whamisa.us ↗</a>
+        <a href="http://en.oolu.com.au/" target="_blank" rel="noopener" data-cursor>oolu.com.au ↗</a>
+        <a href="http://beausome.com.au/" target="_blank" rel="noopener" data-cursor>beausome.com.au ↗</a>
+        <a href="http://edenplaza.co.kr/" target="_blank" rel="noopener" data-cursor>edenplaza.co.kr ↗</a>
+        <a href="index.html#enquiry" data-cursor data-ko="문의">Enquiry</a>
+        <a href="mailto:sales@ensbeauty.com" data-cursor>sales@ensbeauty.com</a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© <span id="year">2026</span> ENS Beauty Group · Eden Natural Science. <span data-ko="모든 권리 보유.">All rights reserved.</span></span>
+      <div class="footer__social">
+        <a href="https://www.instagram.com/whamisa.official/" target="_blank" rel="noopener" aria-label="Instagram" data-cursor><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+        <a href="mailto:sales@ensbeauty.com" aria-label="Email" data-cursor><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+
+<script src="js/brands-data.js?v=20260704e"></script>
+<script src="js/main.js?v=20260704e"></script>
+<script src="js/brand-page.js?v=20260704e"></script>
+<script type="module" src="js/motion-enhance.js?v=20260704e"></script>
+</body>
+</html>

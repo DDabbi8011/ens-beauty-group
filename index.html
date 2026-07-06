@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#1A1E15" />
+<title>ENS Beauty Group — Scientifically Natural | Eden Natural Science</title>
+<meta name="description" content="ENS Beauty Group (Eden Natural Science) crafts organic fermented, scientifically natural cosmetics — home of WHAMISA, 1655H OOLU, BEAUSOME, AUSOME and NEW DAYS. Est. 2004, Korea · USA · UK · Australia." />
+<meta property="og:title" content="ENS Beauty Group — Scientifically Natural" />
+<meta property="og:description" content="Organic fermented cosmetics, engineered by nature and proven by science." />
+<meta property="og:image" content="assets/logo_og.jpg" />
+<meta property="og:type" content="website" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" />
+<link rel="stylesheet" href="css/styles.css?v=20260704e" />
+<script type="importmap">
+{ "imports": {
+  "motion": "https://cdn.jsdelivr.net/npm/motion@12.42.2/+esm",
+  "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+
+<div class="cursor-dot" aria-hidden="true"></div>
+<div class="cursor-ring" aria-hidden="true"></div>
+
+<!-- Preloader -->
+<div class="preloader" id="preloader">
+  <div class="preloader__inner">
+    <svg class="preloader__leaf" viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M30 54C44 45 52 31 52 16 35 18 20 29 20 47M30 54C23 41 21 24 30 6"/></svg>
+    <div class="preloader__mark">ENS BEAUTY GROUP</div>
+    <div class="preloader__bar"><span id="preBar"></span></div>
+    <div class="preloader__pct"><span id="prePct">0</span>% · SCIENTIFICALLY NATURAL</div>
+  </div>
+</div>
+
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- Navigation -->
+<nav class="nav" id="nav">
+  <a href="#top" class="nav__logo" data-cursor>
+    <svg class="leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21C19 17 22 11 22 5 13 6 6 11 6 19M12 21C9 15 8 8 12 2"/></svg>
+    ENS
+  </a>
+  <div class="nav__menu" id="navMenu">
+    <a class="nav__link" href="#about" data-cursor data-ko="회사소개">About</a>
+    <a class="nav__link" href="#brands" data-cursor data-ko="브랜드">Brands</a>
+    <a class="nav__link" href="#science" data-cursor data-ko="기술력">Science</a>
+    <a class="nav__link" href="#heritage" data-cursor data-ko="연혁">Heritage</a>
+    <a class="nav__link" href="#global" data-cursor data-ko="글로벌">Global</a>
+    <a class="nav__link" href="#csr" data-cursor data-ko="CSR">CSR</a>
+    <a class="nav__link" href="#news" data-cursor data-ko="뉴스">News</a>
+    <a class="nav__link" href="#enquiry" data-cursor data-ko="문의">Enquiry</a>
+  </div>
+  <div class="nav__right">
+    <div class="lang">
+      <button id="langEn" class="active" data-cursor>EN</button><span class="sep">/</span><button id="langKo" data-cursor>KO</button>
+    </div>
+    <button class="nav__burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<main id="top">
+
+<!-- HERO -->
+<header class="hero" id="hero">
+  <div class="hero__slides" aria-hidden="true">
+    <div class="hero__slide active"><img src="assets/keyvisual1.jpg" alt="Forest floor and roots"></div>
+    <div class="hero__slide"><img src="assets/keyvisual3.jpg" alt="Natural skincare ritual"></div>
+    <div class="hero__slide"><img src="assets/keyvisual2.jpg" alt="Applying fermented cream"></div>
+  </div>
+  <div class="hero__scrim"></div>
+  <div class="hero__veil"></div>
+
+  <div class="wrap">
+    <div class="hero__eyebrow eyebrow" data-ko="유기농 발효 화장품 · Since 2004">Organic Fermented Cosmetics · Since 2004</div>
+    <h1 class="hero__title" data-ko="자연을 통한<br>과학.">
+      <span class="line"><span class="word">Scientifically</span></span>
+      <span class="line"><span class="word"><em>Natural.</em></span></span>
+    </h1>
+    <p class="hero__sub" id="heroSub" data-ko="이엔에스뷰티그룹(Eden Natural Science)은 꽃·씨앗·뿌리를 자연 발효시켜 과학으로 증명한 스킨케어를 만듭니다. 다섯 개의 뷰티 하우스, 하나의 자연.">We ferment flowers, seeds and roots into skincare proven by science — organic formulations across five distinct houses of beauty, born of one nature.</p>
+    <div class="hero__cta" id="heroCta">
+      <a href="#brands" class="btn btn--gold" data-cursor data-magnetic data-ko="브랜드 살펴보기">Explore Our Brands
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a href="#about" class="btn btn--light" data-cursor data-magnetic data-ko="우리의 이야기">Our Story</a>
+    </div>
+  </div>
+
+  <div class="hero__dots" id="heroDots" aria-hidden="true">
+    <button class="active" data-slide="0"></button>
+    <button data-slide="1"></button>
+    <button data-slide="2"></button>
+  </div>
+  <div class="hero__scrolltag" aria-hidden="true"><span class="mouse"></span><span data-ko="스크롤">Scroll</span></div>
+</header>
+
+<!-- Marquee -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__track">
+    <span>WHAMISA</span><span>1655H OOLU</span><span>BEAUSOME</span><span>AUSOME</span><span>NEW DAYS</span><span>EDEN</span>
+    <span>WHAMISA</span><span>1655H OOLU</span><span>BEAUSOME</span><span>AUSOME</span><span>NEW DAYS</span><span>EDEN</span>
+  </div>
+</div>
+
+<!-- STORY / ABOUT -->
+<section class="story" id="about">
+  <div class="wrap">
+    <div class="story__media" data-reveal>
+      <div class="frame kb"><img src="assets/subvisual2.jpg" alt="Dewy green leaf"></div>
+      <div class="story__badge badge"><span data-ko="자연을<br>통한<br>과학">Naturally<br>Scientific</span></div>
+    </div>
+    <div class="story__copy">
+      <span class="eyebrow" data-reveal="left" data-ko="회사소개">Our Story</span>
+      <h2 class="section-title" data-reveal="clip" data-delay="1" data-ko="자연을 통한 과학.">Science, through nature.</h2>
+      <p class="lead" data-reveal data-delay="2" data-ko="이엔에스뷰티그룹의 이든 연구소(한국·호주)는 1999년부터 피부과·소아과 전문의 및 과학자들과 함께 피부, 모발, 천연 유기농 성분을 연구해 왔습니다. 기술 이상의 마음, 포장 이상의 정성을 지향합니다.">Since 1999, our Eden Research Institute in Korea and Australia has studied skin, hair and organic botanicals alongside dermatologists, pediatricians and scientists. We pursue a value beyond technology, and a care beyond packaging.</p>
+      <p class="lead" data-reveal data-delay="3" data-ko="고품질의 자연 유래 성분을 최소한의 공정으로 담아, 생명력 있는 피부와 헤어를 위한 가장 자연친화적인 솔루션을 제공합니다.">We craft high-quality, nature-derived ingredients through minimal processing — the most skin-friendly solution for living skin and hair.</p>
+
+      <div class="values">
+        <div class="value" data-reveal data-delay="1"><div class="en-sub">Stability &amp; Reliability</div><h4 data-ko="전문 스킨케어">Expert Skincare</h4><p data-ko="세분화·전문화된 제품으로 국내외 전문가가 신뢰하는 안정성을 확립합니다.">Specialised formulas trusted by professionals at home and abroad.</p></div>
+        <div class="value" data-reveal data-delay="2"><div class="en-sub">Skin-friendly</div><h4 data-ko="자연 유래 성분">Natural Ingredients</h4><p data-ko="식물 성분을 응용한 보습에 충실한 균형 잡힌 스킨케어 시스템.">Plant-based, balanced care built on honest hydration.</p></div>
+        <div class="value" data-reveal data-delay="3"><div class="en-sub">Beauty &amp; Science</div><h4 data-ko="코스메슈티컬">Cosmeceutical</h4><p data-ko="미용과 과학을 접목해 세계적 기술과 품질을 담은 전문 스킨케어.">Beauty joined with science — world-class technology in every product.</p></div>
+        <div class="value" data-reveal data-delay="4"><div class="en-sub">Scientific &amp; Emotional</div><h4 data-ko="홀리스틱 케어">Holistic Care</h4><p data-ko="피부 스스로의 힘을 향상시키는 총체적인 스킨케어를 추구합니다.">Total skincare that strengthens the skin's own resilience.</p></div>
+      </div>
+
+      <div class="stats" data-reveal data-delay="2">
+        <div class="stat"><div class="stat__num"><span data-count="2004" data-plain="1">0</span></div><div class="stat__label" data-ko="설립">Established</div></div>
+        <div class="stat"><div class="stat__num"><span data-count="35">0</span><span class="suffix">+</span></div><div class="stat__label" data-ko="브랜드 · 제품">Brands</div></div>
+        <div class="stat"><div class="stat__num"><span data-count="65">0</span><span class="suffix">+</span></div><div class="stat__label" data-ko="수출국">Export Countries</div></div>
+        <div class="stat"><div class="stat__num"><span data-count="4">0</span></div><div class="stat__label" data-ko="글로벌 법인">Global Corporations</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CEO MESSAGE -->
+<section class="ceo" id="ceo">
+  <div class="wrap">
+    <div class="ceo__label">
+      <span class="eyebrow" data-reveal="left" data-ko="CEO 인사말">CEO's Message</span>
+      <h2 data-reveal data-delay="1" data-ko="글로벌 코스메틱 리더">Global Cosmetic Leader</h2>
+      <div class="kw" data-reveal data-delay="2">
+        <span data-ko="도전">Challenge</span><span data-ko="연구">Research</span><span data-ko="개발">Development</span><span data-ko="혁신">Innovation</span>
+      </div>
+    </div>
+    <div class="ceo__body">
+      <p data-reveal data-ko="국내의 협소한 천연 화장품 시장에도 불구하고, 차별화를 위해 틈새시장 개척에 도전했습니다. 그 결과 천연 방부제와 직접 배양한 바실러스 종균을 이용한 발효 화장품 개발에 성공했고, 아시아 기업 최초로 유럽 독일의 유기농 인증을 취득했습니다.">Despite a small domestic market for natural cosmetics, we chose to pioneer the niche. The result: we succeeded in developing natural preservatives and fermented cosmetics using our own cultured Bacillus strains — and became the first Asian company to earn European (German) organic certification.</p>
+      <p data-reveal data-delay="1" data-ko="미국·호주·한국·영국 4개국에 법인을 설립하고, 화장품 종주국인 이탈리아·프랑스와 OEM을 진행하고 있습니다. 매년 30% 이상 성장하며, 노하우와 기술력을 바탕으로 세계 시장에서 글로벌 기업으로 도약하고 있습니다.">We have established corporations across the USA, Australia, Korea and the UK, and run OEM partnerships with Italy and France, the homelands of cosmetics. Growing more than 30% every year, we are leaping onto the world stage as a truly global company.</p>
+      <div class="ceo__sign" data-reveal data-delay="2" data-ko="이엔에스뷰티그룹">— ENS Beauty Group</div>
+    </div>
+  </div>
+</section>
+
+<!-- BRANDS -->
+<section class="brands" id="brands">
+  <div class="wrap">
+    <div class="brands__head">
+      <div>
+        <span class="eyebrow" data-reveal="left" data-ko="브랜드 포트폴리오">The Portfolio</span>
+        <h2 class="section-title" data-reveal="clip" data-delay="1" data-ko="다섯 하우스,<br>하나의 자연.">Five houses,<br>one nature.</h2>
+      </div>
+      <p class="lead" data-reveal data-delay="2" data-ko="각 브랜드는 저마다 다른 뷰티의 언어를 말하지만, 모두 발효된 자연이라는 하나의 심장에서 태어납니다.">Each brand speaks a different dialect of beauty — yet all are born from the same fermented, botanical heart.</p>
+    </div>
+    <div class="brands__grid">
+      <article class="brand-card brand-card--wide" data-reveal data-tilt>
+        <div class="brand-card__media"><img src="assets/main_wide_bg1.jpg" alt="WHAMISA organic fermented mask packs" loading="lazy"></div>
+        <a class="brand-card__link" href="brand.html?b=whamisa" aria-label="WHAMISA" data-cursor></a>
+        <span class="brand-card__accent" data-ko="발효">Fermented</span>
+        <h3 class="brand-card__name">WHAMISA</h3>
+        <p class="brand-card__tag" data-ko="유기농 발효 화장품">Organic Fermented Cosmetics</p>
+        <p class="brand-card__desc" data-ko="꽃·과일·씨앗·뿌리를 자연 발효 공법으로 담아, 어머니의 손길처럼 피부 깊이 영양을 전하고 장벽과 보습력을 높여줍니다.">Flowers, fruits, seeds and roots, naturally fermented — like a mother's gentle touch, delivering deep nutrition, a stronger barrier and lasting moisture.</p>
+        <span class="brand-card__more" data-cursor data-ko="자세히 보기">Discover <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </article>
+
+      <article class="brand-card brand-card--tall" data-reveal data-delay="1" data-tilt>
+        <div class="brand-card__media"><img src="assets/main_wide_bg2.jpg" alt="1655H OOLU handmade toners and oils" loading="lazy"></div>
+        <a class="brand-card__link" href="brand.html?b=oolu" aria-label="1655H OOLU" data-cursor></a>
+        <span class="brand-card__accent" data-ko="핸드메이드 · 1,655시간">Handmade · 1,655h</span>
+        <h3 class="brand-card__name">1655H OOLU</h3>
+        <p class="brand-card__tag" data-ko="자연.. 있는 그대로가 되기 위해">Nature… to be as it is.</p>
+        <p class="brand-card__desc" data-ko="한 병의 울루는 1,655시간의 기다림 끝에 탄생합니다. 모든 공정이 수작업으로 이루어져 꽃잎·잎·뿌리를 가장 신선한 상태로 담아냅니다.">A single bottle is born after 1,655 hours of waiting. Every step is done by hand, keeping petals, leaves and roots in their freshest state.</p>
+        <span class="brand-card__more" data-cursor data-ko="자세히 보기">Discover <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </article>
+
+      <article class="brand-card brand-card--third" data-reveal data-tilt>
+        <div class="brand-card__media"><img src="assets/main_wide_bg3.jpg" alt="BEAUSOME family and baby care" loading="lazy"></div>
+        <a class="brand-card__link" href="brand.html?b=beausome" aria-label="BEAUSOME" data-cursor></a>
+        <span class="brand-card__accent" data-ko="호주 · 가족">Australia · Family</span>
+        <h3 class="brand-card__name">BEAUSOME</h3>
+        <p class="brand-card__tag" data-ko="호주의 자연, 어썸하다">Australia's nature. It is awesome.</p>
+        <p class="brand-card__desc" data-ko="청정 호주에서 온 가족 브랜드. 유아 스킨케어와 홈케어를 아우르며, 독일 더마테스트 최고 등급 '엑설런트'를 받았습니다.">A family brand from clean Australia — baby skincare and home care, awarded the top 'Excellent' grade by Germany's DermaTest.</p>
+        <span class="brand-card__more" data-cursor data-ko="자세히 보기">Discover <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </article>
+
+      <article class="brand-card brand-card--third" data-reveal data-delay="1" data-tilt>
+        <div class="brand-card__media"><img src="assets/main_wide_bg4.jpg" alt="AUSOME botanic water skincare" loading="lazy"></div>
+        <a class="brand-card__link" href="brand.html?b=ausome" aria-label="AUSOME" data-cursor></a>
+        <span class="brand-card__accent" data-ko="호주 · 보태닉">Australia · Botanic</span>
+        <h3 class="brand-card__name">AUSOME</h3>
+        <p class="brand-card__tag" data-ko="오직 보태닉 워터만">Only botanic water used.</p>
+        <p class="brand-card__desc" data-ko="정제수를 쓰지 않고 순수한 자연 유래 성분만으로 만듭니다. 촉촉한 수분과 진정으로 외부 자극에 지친 피부를 편안하게 합니다.">Made with no purified water — only pure, nature-derived ingredients that flood the skin with moisture and calm outer irritation.</p>
+        <span class="brand-card__more" data-cursor data-ko="자세히 보기">Discover <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </article>
+
+      <article class="brand-card brand-card--third" data-reveal data-delay="2" data-tilt>
+        <div class="brand-card__media"><img src="assets/main_wide_bg5.jpg" alt="NEW DAYS colour and lifestyle" loading="lazy"></div>
+        <a class="brand-card__link" href="brand.html?b=newdays" aria-label="NEW DAYS" data-cursor></a>
+        <span class="brand-card__accent" data-ko="컬러 · 라이프스타일">Colour · Lifestyle</span>
+        <h3 class="brand-card__name">NEW DAYS</h3>
+        <p class="brand-card__tag" data-ko="새로운 나를 위한 새로운 선택">New choice for a new me.</p>
+        <p class="brand-card__desc" data-ko="꼭 필요한 최소한의 성분과 포장으로 최적의 효과와 가격을 담고, 수익을 사회에 환원하는 트렌디한 데일리 브랜드.">Minimal ingredients, minimal packaging — best effect at a fair price, and a share of every sale returned to society.</p>
+        <span class="brand-card__more" data-cursor data-ko="자세히 보기">Discover <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+<!-- SIGNATURE COLLECTION — 3D product ring -->
+<section class="showcase" id="showcase">
+  <div class="wrap">
+    <div class="showcase__head">
+      <span class="eyebrow" data-reveal="left" style="display:inline-flex" data-ko="시그니처 컬렉션">Signature Collection</span>
+      <h2 class="section-title" data-reveal="clip" data-delay="1" data-ko="발효의 정수를<br>돌아보세요.">Turn through the<br>best of fermentation.</h2>
+      <p class="lead" data-reveal data-delay="2" style="margin-inline:auto" data-ko="화미사 스토어의 실제 베스트셀러를 3D로 만나보세요. 드래그해서 돌리고, 클릭해서 살펴보세요.">Real bestsellers from the WHAMISA store, in 3D. Drag to spin — click to explore.</p>
+    </div>
+    <div class="ring-stage" id="ringStage" aria-label="3D product carousel">
+      <div class="ring-drag" id="ringDrag"><div class="ring" id="prodRing"></div></div>
+    </div>
+    <div class="showcase__hint" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 12h8M8 12l3-3M8 12l3 3M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"/></svg>
+      <span data-ko="드래그하여 회전 · 클릭하여 보기">Drag to rotate · Click to view</span>
+    </div>
+  </div>
+</section>
+
+
+<!-- INTERACTIVE 3D BOTTLE -->
+<section class="atelier" id="atelier">
+  <div class="wrap atelier__grid">
+    <div class="atelier__copy">
+      <span class="eyebrow" data-reveal="left" data-ko="3D 아틀리에">Rendered in 3D</span>
+      <h2 class="section-title" data-reveal="clip" data-delay="1" data-ko="손끝에서<br>돌려보세요.">Turn it over<br>in your hands.</h2>
+      <p class="lead" data-reveal data-delay="2" data-ko="브라우저에서 실시간으로 렌더링되는 3D 보틀입니다. 드래그해 돌려보고, 아래에서 하우스별 유리 색을 바꿔보세요.">A real bottle, modelled and lit in real time right in your browser. Drag to spin it — then switch the glass to each house's hue below.</p>
+      <div class="atelier__swatches" id="bottleSwatches" data-reveal data-delay="3"></div>
+    </div>
+    <div class="atelier__stage" data-reveal="scale" data-delay="1">
+      <div class="bottle3d" id="bottle3d"><div class="bottle3d__fallback" id="bottle3dFallback"></div></div>
+      <div class="atelier__hint" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3a9 9 0 1 0 9 9M12 3v6M12 3a9 9 0 0 1 9 9"/><path d="M9 12l3 3 3-3"/></svg>
+        <span data-ko="드래그하여 회전">Drag to rotate</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SCIENCE / FERMENTATION -->
+<section class="science" id="science">
+  <div class="wrap">
+    <div class="science__head">
+      <span class="eyebrow" data-reveal="left" data-ko="기술력">How We Make</span>
+      <h2 class="section-title" data-reveal="clip" data-delay="1" data-ko="사람과 자연에<br>가장 가까운 제품.">Closest to people<br>and nature.</h2>
+    </div>
+
+    <div class="pillars3">
+      <div class="pillar3" data-reveal>
+        <svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M24 42c8 0 12-6 12-14 0-9-12-20-12-20S12 19 12 28c0 8 4 14 12 14Z"/><path d="M24 34v-8l5-4"/></svg>
+        <h3 data-ko="원료">Ingredients</h3>
+        <p data-ko="자연 성분은 피부에 치유력을 지닙니다. 그중 피부 친화적인 좋은 원료만을 선별합니다.">Nature holds a healing power for the skin. We select only the skin-friendly best of it.</p>
+      </div>
+      <div class="pillar3" data-reveal data-delay="1">
+        <svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="24" cy="24" r="16"/><path d="M24 8v32M8 24h32"/></svg>
+        <h3 data-ko="공정">Process</h3>
+        <p data-ko="고품질 천연 재료를 최소한의 공정으로 생산해 생동감 있는 피부를 위한 솔루션을 만듭니다.">High-quality botanicals, minimally processed into a solution for vital, living skin.</p>
+      </div>
+      <div class="pillar3" data-reveal data-delay="2">
+        <svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M24 6l4 12h13l-10 8 4 13-11-8-11 8 4-13-10-8h13z"/></svg>
+        <h3 data-ko="프리미엄">Premium</h3>
+        <p data-ko="최고 등급의 원료를 선택하고 끊임없는 R&amp;D로 건강한 피부를 위한 프리미엄 스킨케어를 완성합니다.">Top-grade materials and relentless R&amp;D — premium skincare for genuinely healthier skin.</p>
+      </div>
+    </div>
+
+    <!-- Fermentation -->
+    <div class="ferment" data-reveal>
+      <div class="ferment__media"><img class="kb" src="assets/inovation_bg1.jpg" alt="Natural fermentation bubbles"></div>
+      <div class="ferment__copy">
+        <span class="eyebrow" data-ko="자연 발효 공법">Natural Fermentation</span>
+        <h3 data-ko="발효가 깨우는 자연의 영양.">Fermentation unlocks nature.</h3>
+        <p data-ko="좋은 성분도 피부에 깊이 흡수되지 않으면 소용이 없습니다. 자연 발효한 원료를 바실러스 종균으로 2단계 발효시켜, 영양 손실을 최소화하면서 입자를 잘게 만들어 피부 깊숙이 스며들게 합니다." style="color:rgba(244,240,228,.82)">Even the finest ingredient is wasted if it cannot absorb. We ferment botanicals twice over with Bacillus cultures — minimising nutrient loss while shrinking particles so goodness sinks deep into the skin.</p>
+        <ul class="ferment__benefits">
+          <li data-reveal><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 13 4 4L19 7"/></svg><span data-ko="<b>영양 극대화</b> — 바실러스 발효로 피부 유효 영양분 증가">Maximised nutrition — Bacillus fermentation raises active nutrients</span></li>
+          <li data-reveal data-delay="1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 13 4 4L19 7"/></svg><span data-ko="<b>흡수력 향상</b> — 작아진 입자로 부드러운 사용감">Better absorption — smaller particles, a softer feel</span></li>
+          <li data-reveal data-delay="2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 13 4 4L19 7"/></svg><span data-ko="<b>보습력 향상</b> — 발효 식물 추출물이 피부 본연의 힘을 회복">Deeper moisture — fermented extracts restore the skin's own strength</span></li>
+          <li data-reveal data-delay="3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 13 4 4L19 7"/></svg><span data-ko="<b>보존력 증가</b> — 발효로 생성된 유기산으로 자체 보존력 강화">Natural preservation — organic acids from fermentation protect the formula</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Eco-technology 1655h -->
+    <div class="ecotech">
+      <span class="eyebrow" data-reveal="left" style="justify-content:center" data-ko="에코 테크놀로지">Eco-Technology</span>
+      <div class="ecotech__num" data-reveal data-delay="1"><span data-count="1655">0</span><small data-ko="한 병에 담긴 기다림의 시간">HOURS OF PATIENT CRAFT IN A SINGLE BOTTLE</small></div>
+      <p data-reveal data-delay="2" data-ko="채취, 선별, 건조, 세척, 천연 방부, 불림까지 — 기계 없이 오직 사람의 손으로 1,655시간. 이 기다림이 꽃잎과 잎, 뿌리와 열매를 가장 신선한 상태 그대로 지켜냅니다.">Harvesting, sorting, drying, washing, natural preservation and soaking — 1,655 hours by human hands alone, no machines. This patience keeps every petal, leaf, root and fruit at its freshest.</p>
+      <div class="steps6">
+        <div class="step6" data-reveal><div class="n">01</div><h4 data-ko="꽃·잎 선정">Selection</h4><p data-ko="깨끗한 환경에서 자란 꽃과 잎을 엄선">Flowers &amp; leaves grown in clean nature, hand-chosen</p></div>
+        <div class="step6" data-reveal data-delay="1"><div class="n">02</div><h4 data-ko="자연 건조">Drying</h4><p data-ko="실내에서 서서히 자연 건조">Slow, natural indoor drying</p></div>
+        <div class="step6" data-reveal data-delay="2"><div class="n">03</div><h4 data-ko="선별 작업">Sorting</h4><p data-ko="수작업으로 이물질 제거">Hand-sorting to remove impurities</p></div>
+        <div class="step6" data-reveal data-delay="3"><div class="n">04</div><h4 data-ko="유기물 제거">Cleansing</h4><p data-ko="정제수와 천연 추출물로 정화">Purified water &amp; natural extracts</p></div>
+        <div class="step6" data-reveal data-delay="4"><div class="n">05</div><h4 data-ko="블렌딩">Blending</h4><p data-ko="자연 포뮬라로 원료 보존력 강화">Natural formula, longer preservation</p></div>
+        <div class="step6" data-reveal data-delay="4"><div class="n">06</div><h4 data-ko="천연 불림">Soaking</h4><p data-ko="천연 추출물로 가장 아름다운 상태로">Restored to its most beautiful state</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HERITAGE / HISTORY -->
+<section class="heritage" id="heritage">
+  <div class="wrap">
+    <div class="heritage__head">
+      <span class="eyebrow" data-reveal="left" style="display:inline-flex" data-ko="연혁">Heritage</span>
+      <h2 class="section-title" data-reveal="clip" data-delay="1" data-ko="아름다움을 향해<br>걸어온 길.">The road we've<br>walked for beauty.</h2>
+    </div>
+    <div class="timeline">
+      <div class="tl-item" data-reveal>
+        <div class="year">2018</div><div class="dot"></div>
+        <ul><li data-ko="영국 <b>FENWICK</b>, 이탈리아 <b>LA RINASCENTE</b>, 영국 <b>WHOLE FOODS</b>, 독일 <b>GERBER</b> 백화점 입점"><b>Fenwick</b> (UK), <b>La Rinascente</b> (Italy), <b>Whole Foods</b> (UK) &amp; <b>Gerber</b> (Germany)</li><li data-ko="호주 BONIIK 뷰티백화점 2호점 입점">Australia BONIIK beauty store, 2nd location</li></ul>
+      </div>
+      <div class="tl-item" data-reveal>
+        <div class="year">2017</div><div class="dot"></div>
+        <ul><li data-ko="화미사 다시마 마스크팩, 산업통상자원부 <b>차세대 세계일류상품</b> 선정">Whamisa Kelp Mask named a <b>Next-Generation World-Class Product</b> by Korea's Ministry of Trade</li><li data-ko="미국 <b>SAKS FIFTH AVENUE</b>, 프랑스 <b>PRINTEMPS</b> 백화점 입점 · EWG ALL GREEN 인증">Launched at <b>Saks Fifth Avenue</b> (US) &amp; <b>Printemps</b> (France) · EWG ALL GREEN</li></ul>
+      </div>
+      <div class="tl-item" data-reveal>
+        <div class="year">2016</div><div class="dot"></div>
+        <ul><li data-ko="화미사 올리브잎 미스트, 미국 <b>Refinery29</b> ‘올해의 미스트’ 선정">Whamisa Olive Leaf Mist — <b>Refinery29</b> "Mist of the Year" (US)</li><li data-ko="직영 뷰티샵 <b>EDEN SHOP</b> 오픈 · 미국 코스트코 온라인 입점">Flagship <b>Eden Shop</b> opens · Costco US online</li></ul>
+      </div>
+      <div class="tl-item" data-reveal>
+        <div class="year">2014</div><div class="dot"></div>
+        <ul><li data-ko="<b>BDIH</b> 유기농 인증 (제품·제조 시설)"><b>BDIH</b> organic certification (product &amp; facility)</li><li data-ko="미국법인 <b>ENS USA, INC.</b> · 영국법인 <b>ENS EUROPE</b> 설립"><b>ENS USA, Inc.</b> and <b>ENS Europe</b> (UK) established</li></ul>
+      </div>
+      <div class="tl-item" data-reveal>
+        <div class="year">2009</div><div class="dot"></div>
+        <ul><li data-ko="<b>ISO 9001</b> 인증 · 다수 특허 출원 (온도조절 마스크팩 등)"><b>ISO 9001</b> certified · multiple patents filed</li></ul>
+      </div>
+      <div class="tl-item" data-reveal>
+        <div class="year">2004</div><div class="dot"></div>
+        <ul><li data-ko="㈜이엔에스코리아 설립 · 해외 상표 <b>The Garden of Eden</b> 등록"><b>ENS Korea Co., Ltd.</b> founded · overseas trademark <b>The Garden of Eden</b> registered</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GLOBAL -->
+<section class="global" id="global">
+  <div class="wrap">
+    <div class="global__head">
+      <span class="eyebrow" data-reveal="left" data-ko="글로벌">Global Footprint</span>
+      <h2 class="section-title" data-reveal="clip" data-delay="1" data-ko="네 개의 대륙,<br>하나의 철학.">Four corners,<br>one philosophy.</h2>
+      <p class="lead" data-reveal data-delay="2" style="color:rgba(244,240,228,.82)" data-ko="미국·호주·한국·영국에 법인을 두고, 28개국 총판 네트워크를 통해 65개국 이상에 자연을 전합니다.">Corporations in the USA, Australia, Korea and the UK, and a distributor network across 28 countries carrying nature to more than 65 markets.</p>
+    </div>
+    <div class="global__grid">
+      <div class="gcard" data-reveal><div class="flag">🇰🇷</div><h4 data-ko="대한민국">Korea</h4><p data-ko="본사 · 이든 연구소 · 제조">Headquarters · Eden Institute · Manufacturing</p></div>
+      <div class="gcard" data-reveal data-delay="1"><div class="flag">🇺🇸</div><h4 data-ko="미국">United States</h4><p>ENS USA, Inc. · Saks · Costco</p></div>
+      <div class="gcard" data-reveal data-delay="2"><div class="flag">🇬🇧</div><h4 data-ko="영국">United Kingdom</h4><p>ENS Europe · Fenwick · Whole Foods</p></div>
+      <div class="gcard" data-reveal data-delay="3"><div class="flag">🇦🇺</div><h4 data-ko="호주">Australia</h4><p data-ko="이든 연구소 · BEAUSOME · AUSOME">Eden Institute · BEAUSOME · AUSOME</p></div>
+    </div>
+    <div class="retailers" data-reveal>
+      <span>Saks Fifth Avenue</span><span>Printemps</span><span>La Rinascente</span><span>Whole Foods</span><span>Fenwick</span><span>Costco</span><span>BONIIK</span>
+    </div>
+  </div>
+</section>
+
+<!-- CSR -->
+<section class="csr" id="csr">
+  <div class="wrap">
+    <div class="csr__head">
+      <span class="eyebrow" data-reveal="left" style="display:inline-flex" data-ko="지속가능경영">Responsibility</span>
+      <h2 class="section-title" data-reveal="clip" data-delay="1" data-ko="함께 나눌수록<br>커지는 가치.">Shared value,<br>multiplied.</h2>
+    </div>
+    <div class="csr__grid">
+      <article class="csr-card" data-reveal data-tilt>
+        <img src="assets/business_contact_bg.jpg" alt="Sustainable cultivation" loading="lazy">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22c6-4 9-9 9-14a9 9 0 0 0-9-4 9 9 0 0 0-9 4c0 5 3 10 9 14Z"/><path d="M12 22V8"/></svg>
+        <div class="en-sub">Environmental</div>
+        <h3 data-ko="환경 보호">For the Earth</h3>
+        <p data-ko="생물 다양성을 보호하고 친환경 제품 개발로 생산이 환경에 미치는 영향을 최소화합니다.">We protect biodiversity and develop eco-friendly products to minimise the footprint of everything we make.</p>
+      </article>
+      <article class="csr-card" data-reveal data-delay="1" data-tilt>
+        <img src="assets/customer_review_bg.jpg" alt="Global child sponsorship" loading="lazy">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 8a4 4 0 0 0-8 0M12 8a4 4 0 0 0-8 0M4 8v6a8 8 0 0 0 16 0V8"/></svg>
+        <div class="en-sub">Contribution</div>
+        <h3 data-ko="글로벌 아동 후원">Children's Futures</h3>
+        <p data-ko="국제구호개발 NGO 굿네이버스와 함께 해외 아동 1:1 결연 후원에 참여하여, 수익의 일부가 희망의 씨앗이 됩니다.">Together with the NGO Good Neighbors, we sponsor children 1:1 overseas — a share of every sale becomes a seed of hope.</p>
+      </article>
+      <article class="csr-card" data-reveal data-delay="2" data-tilt>
+        <img src="assets/subvisual3.jpg" alt="Cruelty free, joyful" loading="lazy">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="9" cy="9" r="1.4" fill="currentColor"/><circle cx="15" cy="9" r="1.4" fill="currentColor"/><path d="M6 5C4 6 3 8 4 10M18 5c2 1 3 3 2 5M8 15c1 2 3 3 4 3s3-1 4-3"/></svg>
+        <div class="en-sub">Cruelty-free</div>
+        <h3 data-ko="동물 실험 반대">Kind by Nature</h3>
+        <p data-ko="불필요한 동물 실험에 반대합니다. 우리는 동물 실험을 하지 않으며 대체 실험 방법을 개발하고 있습니다.">We stand against needless animal testing — we never test on animals, and we develop alternative methods instead.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- NEWS -->
+<section class="news" id="news">
+  <div class="wrap">
+    <div class="brands__head">
+      <div>
+        <span class="eyebrow" data-reveal="left" data-ko="뉴스룸">Newsroom</span>
+        <h2 class="section-title" data-reveal="clip" data-delay="1" data-ko="세계가 주목한<br>이엔에스.">The world is<br>watching.</h2>
+      </div>
+      <a class="btn btn--ghost" href="https://www.ensbeautygroup.com/default/news/sub02.php" target="_blank" rel="noopener" data-reveal data-delay="2" data-cursor data-magnetic data-ko="보도자료 전체보기">All Press Releases</a>
+    </div>
+    <div class="news__grid">
+      <article class="news-card" data-reveal data-tilt>
+        <div class="news-card__img"><img src="assets/subvisual_b2.jpg" alt="Whamisa Olive Leaf Mist" loading="lazy"></div>
+        <div class="news-card__body">
+          <div class="news-card__meta" data-ko="프레스 · 미국">Press · USA</div>
+          <h3 data-ko="화미사 올리브잎 미스트, ‘올해의 미스트’">Whamisa's "Mist of the Year"</h3>
+          <p data-ko="미국 최대 온라인 뷰티 매체 Refinery29가 화미사 올리브잎 미스트를 올해의 미스트로 선정했습니다.">Refinery29, the leading US beauty title, crowned the Whamisa Olive Leaf Mist its Mist of the Year.</p>
+          <a class="news-card__link" href="https://www.ensbeautygroup.com/default/news/sub02.php" target="_blank" rel="noopener" data-cursor data-ko="더 읽기">Read more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="news-card" data-reveal data-delay="1" data-tilt>
+        <div class="news-card__img"><img src="assets/subvisual7.jpg" alt="Beauty Forum" loading="lazy"></div>
+        <div class="news-card__body">
+          <div class="news-card__meta" data-ko="이벤트 · 유럽">Event · Europe</div>
+          <h3 data-ko="뷰티 포럼 스위스 2019">Whamisa at Beauty Forum 2019</h3>
+          <p data-ko="화미사가 스위스 뷰티 포럼에서 발효 유기농 스킨케어를 선보이며 유럽 포뮬레이터들의 이목을 사로잡았습니다.">Whamisa presented its fermented organic skincare at Beauty Forum Swiss, drawing Europe's formulators.</p>
+          <a class="news-card__link" href="https://www.ensbeautygroup.com/default/news/sub02.php?com_board_basic=read_form&com_board_idx=265" target="_blank" rel="noopener" data-cursor data-ko="더 읽기">Read more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="news-card" data-reveal data-delay="2" data-tilt>
+        <div class="news-card__img"><img src="assets/subvisual_b5.jpg" alt="Whamisa Organic Flowers Lip Color" loading="lazy"></div>
+        <div class="news-card__body">
+          <div class="news-card__meta" data-ko="신제품">New Arrival</div>
+          <h3 data-ko="화미사 오가닉 플라워 립 컬러">Organic Flowers Lip Color</h3>
+          <p data-ko="꽃 발효를 담은 화미사 오가닉 플라워 립 컬러가 새롭게 출시되었습니다.">Whamisa's new Organic Flowers Lip Color arrives — fermented flowers, worn on the lips.</p>
+          <a class="news-card__link" href="https://www.ensbeautygroup.com/default/news/sub03.php" target="_blank" rel="noopener" data-cursor data-ko="더 읽기">Read more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ENQUIRY / CONTACT -->
+<section class="enquiry" id="enquiry">
+  <div class="wrap">
+    <div class="enquiry__intro">
+      <span class="eyebrow" data-reveal="left" data-ko="문의하기">Enquiry</span>
+      <h2 class="section-title" data-reveal="clip" data-delay="1" data-ko="함께 아름다움을<br>만들어요.">Let's build<br>beauty together.</h2>
+      <p class="lead" data-reveal data-delay="2" data-ko="유통·총판, ODM/OEM 파트너십, 언론 문의 — 무엇이든 알려주시면 담당 팀이 신속히 답변드립니다.">Distribution, ODM/OEM partnership, or press — tell us what you have in mind and our team will respond promptly.</p>
+      <div class="locations" data-reveal data-delay="2">
+        <div class="loc"><h4 data-ko="본사"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>Headquarters</h4><p data-ko="경기도 남양주시 화도읍 폭포로 207-15 · Tel 031-592-0408 · Fax 031-592-0708">207-15 Pokpo-ro, Hwado-eup, Namyangju-si, Gyeonggi-do, Korea · Tel +82-31-592-0408</p></div>
+        <div class="loc"><h4 data-ko="이든샵 (강남)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 9l1-5h16l1 5M4 9v10h16V9M9 19v-5h6v5"/></svg>Eden Shop · Gangnam</h4><p data-ko="서울시 강남구 선릉로 636 키스톤빌딩 · Tel 02-518-7796 · 매일 10:00–20:00">Keystone Bldg, 636 Seolleung-ro, Gangnam-gu, Seoul · Tel +82-2-518-7796 · 10:00–20:00</p></div>
+        <div class="loc"><h4 data-ko="이메일"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg>Email</h4><p><a href="mailto:sales@ensbeauty.com" data-cursor>sales@ensbeauty.com</a></p></div>
+      </div>
+    </div>
+
+    <form class="form-card" id="enquiryForm" novalidate>
+      <div id="formFields">
+        <div class="field"><input type="text" id="name" placeholder=" " required /><label for="name" data-ko="성함">Full name</label></div>
+        <div class="field"><input type="email" id="email" placeholder=" " required /><label for="email" data-ko="이메일 주소">Email address</label></div>
+        <div class="field">
+          <select id="topic" required>
+            <option value="" disabled selected hidden></option>
+            <option data-ko="유통 / 도매">Distribution / Wholesale</option>
+            <option data-ko="ODM / OEM 파트너십">ODM / OEM Partnership</option>
+            <option data-ko="언론 / 미디어">Press &amp; Media</option>
+            <option data-ko="일반 문의">General Enquiry</option>
+          </select>
+          <label for="topic" data-ko="무엇을 도와드릴까요?">How can we help?</label>
+        </div>
+        <div class="field"><textarea id="message" placeholder=" " required></textarea><label for="message" data-ko="메시지">Your message</label></div>
+        <button type="submit" class="btn btn--solid" data-cursor data-magnetic data-ko="문의 보내기">Send Enquiry
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h16M14 6l6 6-6 6"/></svg></button>
+        <p class="form-note" data-ko="보내주시면 문의 관련 연락에 동의하시는 것으로 간주됩니다.">By sending, you agree to be contacted about your enquiry.</p>
+      </div>
+      <div class="form-success" id="formSuccess">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></svg>
+        <h3 data-ko="감사합니다.">Thank you.</h3>
+        <p style="color:var(--ink-2);margin-top:.4rem" data-ko="문의가 전송되었습니다. 곧 연락드리겠습니다.">Your enquiry is on its way. We'll be in touch shortly.</p>
+      </div>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a href="#top" class="nav__logo"><svg class="leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21C19 17 22 11 22 5 13 6 6 11 6 19M12 21C9 15 8 8 12 2"/></svg>ENS Beauty Group</a>
+        <p data-ko="이든 내추럴 사이언스. 자연을 통한 과학으로 완성한 유기농 발효 화장품.">Eden Natural Science. Organic fermented cosmetics, engineered by nature and proven by science.</p>
+      </div>
+      <div class="footer__col">
+        <h5 data-ko="회사">Company</h5>
+        <a href="#about" data-cursor data-ko="회사소개">Our Story</a>
+        <a href="#science" data-cursor data-ko="기술력">Innovation</a>
+        <a href="#heritage" data-cursor data-ko="연혁">Heritage</a>
+        <a href="#global" data-cursor data-ko="글로벌">Global</a>
+      </div>
+      <div class="footer__col">
+        <h5 data-ko="브랜드">Brands</h5>
+        <a href="#brands" data-cursor>WHAMISA · 1655H OOLU</a>
+        <a href="#brands" data-cursor>BEAUSOME · AUSOME</a>
+        <a href="#brands" data-cursor>NEW DAYS · EDEN</a>
+        <a href="#enquiry" data-cursor data-ko="ODM / OEM">ODM / OEM</a>
+      </div>
+      <div class="footer__col">
+        <h5 data-ko="패밀리 사이트">Family Sites</h5>
+        <a href="https://www.whamisa.us" target="_blank" rel="noopener" data-cursor>whamisa.us ↗</a>
+        <a href="http://en.oolu.com.au/" target="_blank" rel="noopener" data-cursor>oolu.com.au ↗</a>
+        <a href="http://beausome.com.au/" target="_blank" rel="noopener" data-cursor>beausome.com.au ↗</a>
+        <a href="http://edenplaza.co.kr/" target="_blank" rel="noopener" data-cursor>edenplaza.co.kr ↗</a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© <span id="year">2026</span> ENS Beauty Group · Eden Natural Science. <span data-ko="모든 권리 보유.">All rights reserved.</span></span>
+      <div class="footer__social">
+        <a href="https://www.instagram.com/whamisa.official/" target="_blank" rel="noopener" aria-label="Instagram" data-cursor><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+        <a href="https://www.ensbeautygroup.com/default/" target="_blank" rel="noopener" aria-label="ENS official site" data-cursor><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14 0 18-3-4-3-14.5 0-18Z"/></svg></a>
+        <a href="mailto:sales@ensbeauty.com" aria-label="Email" data-cursor><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+
+<script src="js/brands-data.js?v=20260704e"></script>
+<script src="js/main.js?v=20260704e"></script>
+<script type="module" src="js/motion-enhance.js?v=20260704e"></script>
+<script type="module" src="js/three-bottle.js?v=20260704e"></script>
+</body>
+</html>
